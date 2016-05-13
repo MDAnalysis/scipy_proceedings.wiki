@@ -24,7 +24,16 @@ Use [this issue tracker](https://github.com/MDAnalysis/scipy_proceedings/issues)
   * In emacs, set your fill column to 9999 and use visual-line mode for soft breaks during display.
 
 ## Generate draft PDF
+There is a script `make_paper.sh` to generate a PDF from the RST. It requires Python and LaTeX to be installed
 
+### Makefile
+To create `paper.pdf` in the same directory as the input files (for quick checking that all looks good): Just run
+```
+make
+```
+and it will rebuild `paper.pdf` if any input files changed.
+
+### Manually
 `cd` to the top level of the repo and run 
 ```
 ./make_paper.sh papers/oliver_beckstein
