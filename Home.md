@@ -5,6 +5,12 @@
 * **Only work on our paper** in `papers/oliver_beckstein`
 
 ## Contributing
+Check out the repository:
+```
+git clone --depth=50  git@github.com:MDAnalysis/scipy_proceedings.git
+```
+will get you the 2016 branch (default) without too much garbage (shallow git copy is fine).
+
 * work on this repository, or
 * submit PRs against this repository
 
