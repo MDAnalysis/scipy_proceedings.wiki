@@ -4,6 +4,12 @@
 * read the [instructions for authors](https://github.com/MDAnalysis/scipy_proceedings/blob/2016/README.md#instructions-for-authors)
 * **Only work on our paper** in `papers/oliver_beckstein`
 
+## Contributing
+* work on this repository, or
+* submit PRs against this repository
+
+Use [this issue tracker](https://github.com/MDAnalysis/scipy_proceedings/issues) for the paper.
+
 ## Formatting
 * use restructured text
 * use the example paper to get an idea what's available
