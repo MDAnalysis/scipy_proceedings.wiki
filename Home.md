@@ -13,15 +13,21 @@ will get you the 2016 branch (default) without too much garbage (shallow git cop
 
 * work on this repository, or
 * submit PRs against this repository
+* generally, follow a **pull request/merge workflow** [#11](https://github.com/MDAnalysis/scipy_proceedings/issues/11)
+  * submit PRs for *small sections*
+  * assign reviewer (and hassle them to merge...)
+  * be prepared to rebase your PR or merge and push the PR again
 
 Use [this issue tracker](https://github.com/MDAnalysis/scipy_proceedings/issues) for the paper.
 
-## Formatting
+## Formatting (style guide)
 * use restructured text
 * use the example paper to get an idea what's available
 * use the bibtex file for bibliography
-* *Do not use hard line breaks for paragraphs*. 
-  * In emacs, set your fill column to 9999 and use visual-line mode for soft breaks during display.
+* line breaks
+  * **One line per independent clause** [#10](https://github.com/MDAnalysis/scipy_proceedings/issues/10) (*Do not use hard line breaks for paragraphs*. In emacs, set your fill column to 9999 and use visual-line mode for soft breaks during display. Insert hard line breaks after each period.)
+  * paragraphs are separated by at least a single empty line (two hard line breaks)
+* use **present tense** [#12](https://github.com/MDAnalysis/scipy_proceedings/issues/12)
 
 ## Generate draft PDF
 There is a script `make_paper.sh` to generate a PDF from the RST. It requires Python and LaTeX to be installed
