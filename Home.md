@@ -25,7 +25,7 @@ Use [this issue tracker](https://github.com/MDAnalysis/scipy_proceedings/issues)
 * use the example paper to get an idea what's available
 * use the bibtex file for bibliography
 * line breaks
-  * **One line per independent clause** [#10](https://github.com/MDAnalysis/scipy_proceedings/issues/10) (*Do not use hard line breaks for paragraphs*. In emacs, set your fill column to 9999 and use visual-line mode for soft breaks during display. Insert hard line breaks after each period.)
+  * **One line per independent clause** [#10](https://github.com/MDAnalysis/scipy_proceedings/issues/10) (*Do not use hard line breaks inside sentences*. In emacs, set your fill column to 9999 and use visual-line mode for soft breaks during display. Insert hard line breaks after each period.)
   * paragraphs are separated by at least a single empty line (two hard line breaks)
 * use **present tense** [#12](https://github.com/MDAnalysis/scipy_proceedings/issues/12)
 
