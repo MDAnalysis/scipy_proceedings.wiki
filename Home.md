@@ -32,12 +32,16 @@ Use [this issue tracker](https://github.com/MDAnalysis/scipy_proceedings/issues)
 ## Generate draft PDF
 There is a script `make_paper.sh` to generate a PDF from the RST. It requires Python and LaTeX to be installed
 
-### Makefile
-To create `paper.pdf` in the same directory as the input files (for quick checking that all looks good): Just run
+### Makefile on branch *with-PDF*
+To create [MDAnalysis_SciPy_2016.pdf](https://github.com/MDAnalysis/scipy_proceedings/blob/with-PDF/papers/oliver_beckstein/MDAnalysis_SciPy_2016.pdf) in the same directory as the input files (for quick checking that all looks good): Just run
 ```
+git checkout with-PDF
+git rebase 2016
 make
 ```
-and it will rebuild `paper.pdf` if any input files changed.
+and it will rebuild `MDAnalysis_SciPy_2016.pdf` if any input files changed.
+
+**Note**: The local paper building `Makefile` only exists on the *with-PDF* branch. The *2016* branch need to be kept clean because it is pending as a submission (as [scipy-conference/scipy_proceedings PR 212](https://github.com/scipy-conference/scipy_proceedings/pull/212)).
 
 ### Manually
 `cd` to the top level of the repo and run 
